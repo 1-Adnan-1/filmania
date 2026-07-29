@@ -2,8 +2,6 @@
 
 Modern ve kullanıcı dostu arayüze sahip, React ve Node.js kullanılarak geliştirilen Full Stack film yönetim uygulaması. Kullanıcılar filmleri listeleyebilir, arayabilir, yeni film ekleyebilir, detaylarını görüntüleyebilir ve filmleri silebilir.
 
-> 🎓 Bu proje üniversite bitirme projesi kapsamında geliştirilmiştir.
-
 ---
 
 ## 🎥 Proje Tanıtımı
